@@ -36,7 +36,7 @@ css/
   responsive.css   mobile-first breakpoints (768 / 1024 / 1440)
 js/
   utils.js         HJ namespace: config, formatting, storage, icons, toasts, form validation, modal helpers
-  data.js          menu catalogue, categories, promo codes
+  data.js          menu catalog, categories, promo codes
   cart.js          cart store (localStorage, cross-tab sync) and cart drawer UI
   main.js          shared header/footer/drawer, nav, smooth scroll, reveal, back-to-top, newsletter, contact
   menu.js          product cards, product modal, menu filtering and search
@@ -77,7 +77,7 @@ All of these are **placeholders**:
 
 ## Accessibility and performance notes
 
-- Semantic landmarks, skip link, labelled forms with inline `aria-describedby` errors, focus moves to the first invalid field.
+- Semantic landmarks, skip link, labeled forms with inline `aria-describedby` errors, focus moves to the first invalid field.
 - Native `<dialog>` for the modal and cart drawer (focus containment, Esc to close, focus restored on close); toasts sit above open dialogs.
 - Keyboard: arrow keys move between menu categories, Esc clears search and closes the mobile nav, visible focus rings throughout.
 - `prefers-reduced-motion` disables animations.

@@ -40,7 +40,7 @@
 
   const minutesToHHMM = (mins) => `${String(Math.floor(mins / 60)).padStart(2, "0")}:${String(mins % 60).padStart(2, "0")}`;
 
-  /** Bookable slots for a date, honouring opening hours and same-day lead time. */
+  /** Bookable slots for a date, honoring opening hours and same-day lead time. */
   const slotsFor = (date) => {
     const hours = HJ.hours.forDay(date.getDay());
     const open = HJ.hours.toMinutes(hours.open);

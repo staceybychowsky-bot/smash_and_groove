@@ -5,7 +5,7 @@
  * localStorage, syncs across tabs, and notifies subscribers on every change so
  * the header badge, drawer and checkout summary always stay in step.
  *
- * Prices are never stored in the cart — they're resolved from the catalogue
+ * Prices are never stored in the cart — they're resolved from the catalog
  * on read, so a stale localStorage entry can't change what an item costs.
  */
 (function () {
@@ -20,7 +20,7 @@
    * ---------------------------------------------------------------------- */
   const emptyState = () => ({ items: [], promo: null, fulfillment: "delivery" });
 
-  /** Drop anything that no longer exists in the catalogue or is malformed. */
+  /** Drop anything that no longer exists in the catalog or is malformed. */
   const sanitize = (raw) => {
     const state = Object.assign(emptyState(), raw && typeof raw === "object" ? raw : {});
     state.items = (Array.isArray(state.items) ? state.items : []).filter((item) => {
@@ -170,7 +170,7 @@
     },
 
     /**
-     * All money maths in one place.
+     * All money math in one place.
      * Delivery is free for pickup, over the threshold, or with FREESHIP.
      */
     totals() {

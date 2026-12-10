@@ -1,5 +1,5 @@
 /**
- * Smash & Groove — menu catalogue and promo codes.
+ * Smash & Groove — menu catalog and promo codes.
  *
  * PLACEHOLDER DATA: dish names, descriptions and prices are sample content for
  * this frontend build. Replace them with the restaurant's real menu (or load it
@@ -76,9 +76,9 @@
       category: "burgers",
       price: 15.49,
       image: "photo-1550547660-d9450f859349",
-      description: "Two crispy-edged patties, double American cheese, caramelised onions.",
+      description: "Two crispy-edged patties, double American cheese, caramelized onions.",
       details:
-        "Two thin smashed patties with lacy, caramelised edges, two slices of melty American cheese, slow-cooked onions, mustard and a smear of garlic aioli. Big, messy, unforgettable.",
+        "Two thin smashed patties with lacy, caramelized edges, two slices of melty American cheese, slow-cooked onions, mustard and a smear of garlic aioli. Big, messy, unforgettable.",
       badges: ["hot"],
       popular: true,
       calories: 1040,
@@ -91,9 +91,9 @@
       category: "burgers",
       price: 14.99,
       image: "photo-1553979459-d2229ba7433b",
-      description: "Smoky BBQ glaze, crispy streaky bacon, onion rings and smoked gouda.",
+      description: "Smoky BBQ glaze, crispy thick-cut bacon, onion rings and smoked gouda.",
       details:
-        "A juicy beef patty brushed with hickory BBQ glaze, layered with crispy streaky bacon, a golden onion ring and smoked gouda. Finished with pickled jalapeños for a gentle kick.",
+        "A juicy beef patty brushed with hickory BBQ glaze, layered with crispy thick-cut bacon, a golden onion ring and smoked gouda. Finished with pickled jalapeños for a gentle kick.",
       badges: [],
       popular: false,
       calories: 960,
@@ -108,7 +108,7 @@
       image: "photo-1606755962773-d324e0a13086",
       description: "Buttermilk fried thigh, hot honey drizzle, slaw and pickles.",
       details:
-        "A 24-hour buttermilk-brined chicken thigh, double dredged and fried until shatteringly crisp, then drizzled with chilli-infused hot honey. Topped with tangy slaw and pickles.",
+        "A 24-hour buttermilk-brined chicken thigh, double dredged and fried until shatteringly crisp, then drizzled with chili-infused hot honey. Topped with tangy slaw and pickles.",
       badges: ["new"],
       popular: true,
       calories: 840,
@@ -123,7 +123,7 @@
       image: "photo-1520072959219-c595dc870360",
       description: "Charred plant-based patty, avocado, roasted peppers, vegan mayo.",
       details:
-        "A smoky plant-based patty with sliced avocado, fire-roasted red peppers, rocket and vegan chipotle mayo on a toasted seeded bun. Ask for a vegan bun swap in special instructions.",
+        "A smoky plant-based patty with sliced avocado, fire-roasted red peppers, arugula and vegan chipotle mayo on a toasted seeded bun. Ask for a vegan bun swap in special instructions.",
       badges: ["veg"],
       popular: false,
       calories: 620,
@@ -153,9 +153,9 @@
       category: "pizza",
       price: 13.99,
       image: "photo-1628840042765-356cda07504e",
-      description: "Cupping pepperoni, mozzarella, hot honey and chilli flakes.",
+      description: "Cupping pepperoni, mozzarella, hot honey and chili flakes.",
       details:
-        "Generous layers of cup-and-char pepperoni over mozzarella and tomato, finished with a hot honey drizzle and chilli flakes. Sweet heat in every slice.",
+        "Generous layers of cup-and-char pepperoni over mozzarella and tomato, finished with a hot honey drizzle and chili flakes. Sweet heat in every slice.",
       badges: ["bestseller"],
       popular: true,
       calories: 980,
@@ -168,9 +168,9 @@
       category: "pizza",
       price: 14.49,
       image: "photo-1565299624946-b28f40a0ae38",
-      description: "BBQ base, roast chicken, red onion, smoked mozzarella, coriander.",
+      description: "BBQ base, roast chicken, red onion, smoked mozzarella, cilantro.",
       details:
-        "A tangy BBQ sauce base topped with roast chicken, thin-sliced red onion, smoked mozzarella and fresh coriander. A crowd favourite for sharing.",
+        "A tangy BBQ sauce base topped with roast chicken, thin-sliced red onion, smoked mozzarella and fresh cilantro. A crowd favorite for sharing.",
       badges: [],
       popular: false,
       calories: 1010,
@@ -217,7 +217,7 @@
       image: "photo-1562967914-608f82629710",
       description: "Hand-breaded tenders tossed in sticky hot honey glaze.",
       details:
-        "Juicy hand-breaded chicken tenders, tossed in sticky chilli honey glaze and sprinkled with sesame. Comes with ranch for dipping.",
+        "Juicy hand-breaded chicken tenders, tossed in sticky chili honey glaze and sprinkled with sesame. Comes with ranch for dipping.",
       badges: ["hot"],
       popular: false,
       calories: 720,
@@ -279,7 +279,7 @@
       image: "photo-1553909489-cd47e0907980",
       description: "Three-cheese melt on buttery sourdough with tomato relish.",
       details:
-        "Cheddar, mozzarella and gruyère melted between thick slices of butter-griddled sourdough, served with a sweet tomato and chilli relish for dipping.",
+        "Cheddar, mozzarella and gruyère melted between thick slices of butter-griddled sourdough, served with a sweet tomato and chili relish for dipping.",
       badges: ["veg"],
       popular: false,
       calories: 690,
@@ -294,9 +294,9 @@
       category: "sides",
       price: 7.99,
       image: "photo-1573080496219-bb080dd4f877",
-      description: "Skin-on fries, cheese sauce, crispy bacon bits and spring onion.",
+      description: "Skin-on fries, cheese sauce, crispy bacon bits and green onions.",
       details:
-        "Our skin-on fries buried under warm cheddar sauce, crispy bacon bits, jalapeños, spring onions and a drizzle of Groove sauce. Built for sharing (or not).",
+        "Our skin-on fries buried under warm cheddar sauce, crispy bacon bits, jalapeños, green onions and a drizzle of Groove sauce. Built for sharing (or not).",
       badges: ["bestseller"],
       popular: true,
       calories: 740,
@@ -434,7 +434,7 @@
       price: 2.49,
       image: "photo-1554866585-cd94860890b7",
       description: "Ice-cold fountain cola, diet cola or lemon-lime.",
-      details: "Ice-cold fountain soda. Let us know your flavour (cola, diet cola or lemon-lime) in special instructions.",
+      details: "Ice-cold fountain soda. Let us know your flavor (cola, diet cola or lemon-lime) in special instructions.",
       badges: [],
       popular: false,
       calories: 150,
@@ -450,7 +450,7 @@
       price: 18.99,
       image: "photo-1594212699903-ec8a3eca50f5",
       description: "Classic Smash burger, Sea Salt fries and a medium soda.",
-      details: "Our signature Classic Smash burger with a regular Sea Salt Fries and a medium Classic Soda. Swap your drink flavour in special instructions.",
+      details: "Our signature Classic Smash burger with a regular Sea Salt Fries and a medium Classic Soda. Swap your drink flavor in special instructions.",
       badges: ["hot"],
       popular: false,
       hidden: true,

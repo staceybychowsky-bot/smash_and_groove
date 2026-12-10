@@ -179,7 +179,7 @@
   /* ------------------------------------------------------------------------
    * Images
    * Food photography is served from Unsplash's CDN with on-the-fly resizing.
-   * Replace with self-hosted, optimised assets in /assets/images for launch.
+   * Replace with self-hosted, optimized assets in /assets/images for launch.
    * ---------------------------------------------------------------------- */
   HJ.imageUrl = (photoId, width = 800) =>
     `https://images.unsplash.com/${photoId}?auto=format&fit=crop&w=${width}&q=70`;
@@ -532,7 +532,7 @@
       if (!dialog || !dialog.open) return;
       dialog.close();
     },
-    /** Shared behaviour: close on backdrop click, unlock scroll, restore focus. */
+    /** Shared behavior: close on backdrop click, unlock scroll, restore focus. */
     enhance(dialog) {
       if (!dialog || dialog.dataset.enhanced) return;
       dialog.dataset.enhanced = "true";

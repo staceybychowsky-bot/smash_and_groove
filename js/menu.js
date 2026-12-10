@@ -267,14 +267,14 @@
       )
       .join("");
 
-    const normalise = (s) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+    const normalize = (s) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
 
     const filtered = () => {
-      const q = normalise(state.query.trim());
+      const q = normalize(state.query.trim());
       return menuItems.filter((p) => {
         if (state.category !== "all" && p.category !== state.category) return false;
         if (!q) return true;
-        const haystack = normalise(`${p.name} ${p.description} ${categoryLabel(p.category)} ${p.badges.join(" ")}`);
+        const haystack = normalize(`${p.name} ${p.description} ${categoryLabel(p.category)} ${p.badges.join(" ")}`);
         return q.split(/\s+/).every((term) => haystack.includes(term));
       });
     };
@@ -372,7 +372,7 @@
       initFeatured();
       initMenuPage();
     } catch (err) {
-      console.error("[HJ] Menu failed to initialise:", err);
+      console.error("[HJ] Menu failed to initialize:", err);
       const grid = $("[data-menu-grid]") || $("[data-featured-grid]");
       if (grid) grid.innerHTML = `<p class="form-alert form-alert--error">Sorry — the menu couldn't load. Please refresh the page.</p>`;
     }

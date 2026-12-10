@@ -1,5 +1,5 @@
 /**
- * Smash & Groove — site shell & global behaviour.
+ * Smash & Groove — site shell & global behavior.
  *
  * Renders the shared header, footer, cart drawer and utility buttons into each
  * page (one source of truth instead of copy-pasted markup), then wires up:
@@ -403,7 +403,7 @@
       HJ.cartUI.init();
       HJ.observeReveals();
     } catch (err) {
-      console.error("[HJ] Failed to initialise the page:", err);
+      console.error("[HJ] Failed to initialize the page:", err);
     }
   });
 })();
