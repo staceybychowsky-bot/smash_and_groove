@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Book a Table | Smash &amp; Groove Reservations</title>
+  <meta name="description" content="Reserve a table at Smash &amp; Groove. Pick your date, time and party size for burgers, pizza and great vibes." />
+  <meta name="theme-color" content="#111111" />
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Smash &amp; Groove" />
+  <meta property="og:title" content="Book a Table at Smash &amp; Groove" />
+  <meta property="og:description" content="Pick a date, time and party size — we'll save you a seat." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&amp;fit=crop&amp;w=1200&amp;h=630&amp;q=70" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Outfit:wght@500;600;700;800&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+
+  <script src="js/utils.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/reservation.js" defer></script>
+</head>
+<body data-page="reservation">
+  <main id="main" tabindex="-1">
+    <section class="page-hero" aria-labelledby="res-title">
+      <img class="page-hero__bg" data-photo="photo-1555396273-367ea4eb4db5" data-width="1600" alt="" width="1600" height="900" />
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Reservations</span></nav>
+        <h1 id="res-title">Book a <span class="text-gradient">table</span></h1>
+        <p>Date night, birthday or squad hangout — pick a time and we'll save you a seat.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Reservation form">
+      <div class="container split">
+        <form class="panel" data-reservation-form novalidate>
+          <div class="form-section">
+            <h2 class="form-section__title"><span>1</span> When are you coming?</h2>
+            <div class="form-grid form-grid--2">
+              <div class="field">
+                <label class="field__label" for="res-date">Date<span class="req" aria-hidden="true">*</span></label>
+                <input class="input" id="res-date" name="date" type="date" required data-msg-value-missing="Please choose a date."
+                       data-msg-range-underflow="That date has passed — please pick today or a future date."
+                       data-msg-range-overflow="We take bookings up to 60 days ahead." />
+                <p class="field__hint" data-date-hint>Bookings open up to 60 days ahead.</p>
+              </div>
+              <div class="field">
+                <label class="field__label" for="res-time">Time<span class="req" aria-hidden="true">*</span></label>
+                <select class="select" id="res-time" name="time" required disabled data-msg-value-missing="Please choose a time.">
+                  <option value="">Choose a date first</option>
+                </select>
+              </div>
+              <div class="field field--full">
+                <span class="field__label" id="guests-label">Number of guests<span class="req" aria-hidden="true">*</span></span>
+                <div class="input-group">
+                  <div class="stepper stepper--lg" role="group" aria-labelledby="guests-label">
+                    <button type="button" data-guests="-1" aria-label="Fewer guests"><span data-icon="minus"></span></button>
+                    <output data-guests-output aria-live="polite">2</output>
+                    <button type="button" data-guests="1" aria-label="More guests"><span data-icon="plus"></span></button>
+                  </div>
+                  <input type="hidden" name="guests" value="2" />
+                </div>
+                <p class="field__hint" data-guests-hint>Up to 12 guests online. Larger groups — please call us.</p>
+              </div>
+              <fieldset class="field field--full choice-group">
+                <legend class="field__label">Seating preference</legend>
+                <label class="choice">
+                  <input type="radio" name="seating" value="Indoor" checked />
+                  <span class="choice__card"><strong>Indoor</strong><span>Main dining room</span></span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="seating" value="Patio" />
+                  <span class="choice__card"><strong>Patio</strong><span>Weather permitting</span></span>
+                </label>
+              </fieldset>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <h2 class="form-section__title"><span>2</span> Your details</h2>
+            <div class="form-grid form-grid--2">
+              <div class="field field--full">
+                <label class="field__label" for="res-name">Full name<span class="req" aria-hidden="true">*</span></label>
+                <input class="input" id="res-name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="80"
+                       data-msg-value-missing="Please enter the name for the booking." />
+              </div>
+              <div class="field">
+                <label class="field__label" for="res-phone">Phone number<span class="req" aria-hidden="true">*</span></label>
+                <input class="input" id="res-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required maxlength="20"
+                       placeholder="(555) 123-4567" data-msg-value-missing="Please enter a phone number." />
+              </div>
+              <div class="field">
+                <label class="field__label" for="res-email">Email<span class="req" aria-hidden="true">*</span></label>
+                <input class="input" id="res-email" name="email" type="email" autocomplete="email" required maxlength="120"
+                       placeholder="you@example.com" data-msg-value-missing="Please enter your email." />
+              </div>
+              <div class="field">
+                <label class="field__label" for="res-occasion">Occasion <span class="field__hint">(optional)</span></label>
+                <select class="select" id="res-occasion" name="occasion">
+                  <option value="">None</option>
+                  <option>Birthday</option>
+                  <option>Anniversary</option>
+                  <option>Date night</option>
+                  <option>Business</option>
+                  <option>Celebration</option>
+                </select>
+              </div>
+              <div class="field field--full">
+                <label class="field__label" for="res-requests">Special requests <span class="field__hint">(optional)</span></label>
+                <textarea class="textarea" id="res-requests" name="requests" maxlength="300"
+                          placeholder="High chair, accessibility needs, allergies, surprise cake…"></textarea>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <p class="demo-note"><span data-icon="info"></span>
+              <span><strong>Demo booking:</strong> this form isn't connected to a reservation system yet, so no table is actually held.
+              To guarantee a table, please call us.</span>
+            </p>
+            <div class="form-alert form-alert--error mt-4" data-res-error role="alert" hidden></div>
+            <button type="submit" class="btn btn--primary btn--lg btn--block mt-4"><span data-icon="calendar"></span> Request reservation</button>
+          </div>
+        </form>
+
+        <aside class="reservation-aside">
+          <div class="reservation-aside__img">
+            <img data-photo="photo-1517248135467-4c7edcad34c4" data-width="800" data-sizes="(min-width: 1024px) 400px, 100vw" alt="The warm, lively dining room at Smash &amp; Groove" loading="lazy" width="800" height="600" />
+          </div>
+          <div class="panel">
+            <h2 class="panel__title">Good to know</h2>
+            <ul class="check-list" role="list">
+              <li><span data-icon="check"></span><div><strong>We hold tables for 15 minutes</strong><p>Running late? Give us a call and we'll do our best.</p></div></li>
+              <li><span data-icon="check"></span><div><strong>Last seating 1 hour before close</strong><p>Kitchen keeps cooking until closing time.</p></div></li>
+              <li><span data-icon="check"></span><div><strong>Walk-ins welcome</strong><p>Bar seating is always first come, first served.</p></div></li>
+            </ul>
+          </div>
+          <div class="panel">
+            <h2 class="panel__title">Opening hours</h2>
+            <p class="panel__lead"><span class="status-pill" data-open-status></span></p>
+            <table class="hours" data-hours-table aria-label="Opening hours"></table>
+            <a class="btn btn--ghost btn--block mt-4" data-phone href="#"></a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- Reservation confirmation modal -->
+  <dialog class="modal modal--sm" id="reservation-modal" aria-labelledby="res-modal-title">
+    <button type="button" class="icon-btn modal__close" data-close-modal aria-label="Close"><span data-icon="close"></span></button>
+    <div class="modal__scroll">
+      <div class="modal__body confirmation" data-res-modal-body></div>
+    </div>
+  </dialog>
+</body>
+</html>

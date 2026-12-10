@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Smash &amp; Groove logo">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF6B00"/>
+      <stop offset="1" stop-color="#FFC247"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="url(#g)"/>
+  <!-- stylised burger: bun, patty, bun -->
+  <path d="M14 27c0-8 8-13 18-13s18 5 18 13z" fill="#111"/>
+  <circle cx="25" cy="20" r="1.4" fill="#FFC247"/>
+  <circle cx="32" cy="18" r="1.4" fill="#FFC247"/>
+  <circle cx="39" cy="20" r="1.4" fill="#FFC247"/>
+  <rect x="12" y="30" width="40" height="6" rx="3" fill="#111"/>
+  <path d="M14 39h36v2a7 7 0 0 1-7 7H21a7 7 0 0 1-7-7z" fill="#111"/>
+</svg>

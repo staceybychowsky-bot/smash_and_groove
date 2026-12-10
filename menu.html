@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Menu | Smash &amp; Groove — Burgers, Pizza, Fried Chicken &amp; More</title>
+  <meta name="description" content="Browse the full Smash &amp; Groove menu: smash burgers, stone-baked pizza, fried chicken, sandwiches, fries, desserts and drinks. Filter, search and order online." />
+  <meta name="theme-color" content="#111111" />
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Smash &amp; Groove" />
+  <meta property="og:title" content="The Smash &amp; Groove Menu" />
+  <meta property="og:description" content="Smash burgers, pizza, fried chicken, sides, desserts and shakes — order online." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&amp;fit=crop&amp;w=1200&amp;h=630&amp;q=70" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Outfit:wght@500;600;700;800&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+
+  <script src="js/utils.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/menu.js" defer></script>
+</head>
+<body data-page="menu">
+  <main id="main" tabindex="-1">
+    <section class="page-hero" aria-labelledby="menu-title">
+      <img class="page-hero__bg" data-photo="photo-1504674900247-0877df9cc836" data-width="1600" alt="" width="1600" height="900" />
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Menu</span></nav>
+        <h1 id="menu-title">The <span class="text-gradient">Menu</span></h1>
+        <p>Everything made fresh to order. Tap a dish to pick your size, add special instructions and drop it in your cart.</p>
+      </div>
+    </section>
+
+    <div class="menu-toolbar">
+      <div class="container menu-toolbar__inner">
+        <form class="input-icon" role="search" data-menu-search-form>
+          <span class="input-icon__glyph" data-icon="search"></span>
+          <label class="visually-hidden" for="menu-search">Search the menu</label>
+          <input class="input" id="menu-search" type="search" placeholder="Search burgers, wings, shakes…" autocomplete="off" maxlength="60" data-menu-search />
+          <button type="button" class="input-icon__clear" data-clear-search aria-label="Clear search" hidden><span data-icon="close"></span></button>
+        </form>
+        <div class="category-tabs" data-category-tabs role="group" aria-label="Filter by category"></div>
+      </div>
+    </div>
+
+    <section class="container section" aria-labelledby="results-heading">
+      <div class="menu-meta">
+        <h2 class="panel__title" id="results-heading" data-results-heading>Full menu</h2>
+        <p data-results-count aria-live="polite"></p>
+      </div>
+
+      <div class="product-grid product-grid--4" data-menu-grid aria-busy="true">
+        <!-- Skeleton placeholders, replaced by js/menu.js -->
+        <div class="product-card skeleton" aria-hidden="true"><div class="product-card__media"></div><div class="product-card__body"><div class="skeleton__line skeleton__line--title"></div><div class="skeleton__line"></div><div class="skeleton__line skeleton__line--short"></div></div></div>
+        <div class="product-card skeleton" aria-hidden="true"><div class="product-card__media"></div><div class="product-card__body"><div class="skeleton__line skeleton__line--title"></div><div class="skeleton__line"></div><div class="skeleton__line skeleton__line--short"></div></div></div>
+        <div class="product-card skeleton" aria-hidden="true"><div class="product-card__media"></div><div class="product-card__body"><div class="skeleton__line skeleton__line--title"></div><div class="skeleton__line"></div><div class="skeleton__line skeleton__line--short"></div></div></div>
+        <div class="product-card skeleton" aria-hidden="true"><div class="product-card__media"></div><div class="product-card__body"><div class="skeleton__line skeleton__line--title"></div><div class="skeleton__line"></div><div class="skeleton__line skeleton__line--short"></div></div></div>
+      </div>
+      <noscript><p class="form-alert form-alert--error">Please enable JavaScript to browse the menu and order online.</p></noscript>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact &amp; Location | Smash &amp; Groove</title>
+  <meta name="description" content="Get in touch with Smash &amp; Groove. Find our address, opening hours, phone, email and directions, or send us a message." />
+  <meta name="theme-color" content="#111111" />
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Smash &amp; Groove" />
+  <meta property="og:title" content="Contact Smash &amp; Groove" />
+  <meta property="og:description" content="Address, hours, directions and a contact form." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&amp;fit=crop&amp;w=1200&amp;h=630&amp;q=70" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Outfit:wght@500;600;700;800&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+
+  <script src="js/utils.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="contact">
+  <main id="main" tabindex="-1">
+    <section class="page-hero" aria-labelledby="contact-title">
+      <img class="page-hero__bg" data-photo="photo-1517248135467-4c7edcad34c4" data-width="1600" alt="" width="1600" height="900" />
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Contact</span></nav>
+        <h1 id="contact-title">Say <span class="text-gradient">hello</span></h1>
+        <p>Questions, feedback, events or catering? Drop us a line — or swing by and say hi in person.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="contact-form-title">
+      <div class="container split split--reverse">
+        <div class="contact-cards">
+          <div class="panel info-row">
+            <span class="info-row__icon" data-icon="pin"></span>
+            <div><h3>Address</h3><p data-address></p></div>
+          </div>
+          <div class="panel info-row">
+            <span class="info-row__icon" data-icon="phone"></span>
+            <div><h3>Phone</h3><a data-phone href="#"></a></div>
+          </div>
+          <div class="panel info-row">
+            <span class="info-row__icon" data-icon="mail"></span>
+            <div><h3>Email</h3><a data-email href="#"></a></div>
+          </div>
+          <div class="panel">
+            <div class="info-row">
+              <span class="info-row__icon" data-icon="clock"></span>
+              <div class="hours-wrap">
+                <h3>Opening hours</h3>
+                <p class="mt-4"><span class="status-pill" data-open-status></span></p>
+              </div>
+            </div>
+            <table class="hours mt-4" data-hours-table aria-label="Opening hours"></table>
+          </div>
+          <div class="panel">
+            <h3 class="panel__title">Follow the vibes</h3>
+            <div class="social-row mt-4" data-social></div>
+          </div>
+        </div>
+
+        <form class="panel" id="contact-form" data-contact-form novalidate aria-labelledby="contact-form-title">
+          <h2 class="panel__title" id="contact-form-title">Send us a message</h2>
+          <p class="panel__lead">We usually reply within one business day.</p>
+          <div class="form-grid form-grid--2">
+            <div class="field">
+              <label class="field__label" for="ct-name">Name<span class="req" aria-hidden="true">*</span></label>
+              <input class="input" id="ct-name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="80"
+                     data-msg-value-missing="Please tell us your name." />
+            </div>
+            <div class="field">
+              <label class="field__label" for="ct-email">Email<span class="req" aria-hidden="true">*</span></label>
+              <input class="input" id="ct-email" name="email" type="email" autocomplete="email" required maxlength="120"
+                     data-msg-value-missing="Please enter your email so we can reply." />
+            </div>
+            <div class="field field--full">
+              <label class="field__label" for="ct-topic">Topic<span class="req" aria-hidden="true">*</span></label>
+              <select class="select" id="ct-topic" name="topic" required data-msg-value-missing="Please choose a topic.">
+                <option value="">Choose a topic</option>
+                <option>General question</option>
+                <option>Feedback on my order</option>
+                <option>Private events &amp; parties</option>
+                <option>Catering</option>
+                <option>Careers</option>
+              </select>
+            </div>
+            <div class="field field--full">
+              <label class="field__label" for="ct-message">Message<span class="req" aria-hidden="true">*</span></label>
+              <textarea class="textarea" id="ct-message" name="message" required minlength="10" maxlength="1000" rows="6"
+                        data-msg-value-missing="Please write a message."></textarea>
+            </div>
+          </div>
+          <div class="form-alert form-alert--success mt-4" data-contact-status tabindex="-1" role="status" hidden></div>
+          <p class="demo-note mt-4"><span data-icon="info"></span><span>Demo form — messages are not delivered until a backend or form service is connected.</span></p>
+          <button type="submit" class="btn btn--primary btn--lg btn--block mt-4"><span data-icon="send"></span> Send message</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section section--surface" id="location" aria-labelledby="map-title">
+      <div class="container">
+        <div class="section__header section__header--split reveal">
+          <div>
+            <p class="eyebrow">Locations</p>
+            <h2 class="section__title" id="map-title">Find your way to Smash &amp; Groove</h2>
+            <p class="section__lead">Street parking nearby and close to public transport (placeholder details).</p>
+          </div>
+          <a class="btn btn--primary btn--lg" data-directions href="#"><span data-icon="navigation"></span> Get directions</a>
+        </div>
+        <div class="map reveal">
+          <iframe data-map title="Map showing the Smash &amp; Groove location (placeholder address)" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <span class="map__note">Placeholder location — update in js/utils.js</span>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

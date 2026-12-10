@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Checkout | Smash &amp; Groove</title>
+  <meta name="description" content="Review your Smash &amp; Groove order, choose delivery or pickup and place your order." />
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#111111" />
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Smash &amp; Groove" />
+  <meta property="og:title" content="Checkout — Smash &amp; Groove" />
+  <meta property="og:description" content="Review your order and choose delivery or pickup." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Outfit:wght@500;600;700;800&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+
+  <script src="js/utils.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/checkout.js" defer></script>
+</head>
+<body data-page="checkout">
+  <main id="main" tabindex="-1" class="section">
+    <div class="container" data-checkout-root>
+
+      <!-- ===== Checkout view ===== -->
+      <div data-view="checkout">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><a href="menu.html">Menu</a><span aria-hidden="true">/</span><span aria-current="page">Checkout</span></nav>
+        <h1 class="section__title">Checkout</h1>
+        <ol class="checkout-steps" role="list" aria-label="Checkout progress">
+          <li class="is-done"><span class="step-num">1</span> Cart</li>
+          <li class="is-active" aria-current="step"><span class="step-num">2</span> Details</li>
+          <li><span class="step-num">3</span> Confirmation</li>
+        </ol>
+
+        <div class="split">
+          <form class="panel" id="checkout-form" data-checkout-form novalidate>
+            <div class="form-section">
+              <h2 class="form-section__title"><span>1</span> How would you like your order?</h2>
+              <fieldset class="choice-group">
+                <legend class="visually-hidden">Delivery or pickup</legend>
+                <label class="choice">
+                  <input type="radio" name="fulfillment" value="delivery" checked />
+                  <span class="choice__card"><strong><span data-icon="bike"></span> Delivery</strong><span data-delivery-copy>To your door · ~25–35 min</span></span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="fulfillment" value="pickup" />
+                  <span class="choice__card"><strong><span data-icon="store"></span> Pickup</strong><span>Ready in ~15–20 min · Free</span></span>
+                </label>
+              </fieldset>
+            </div>
+
+            <div class="form-section">
+              <h2 class="form-section__title"><span>2</span> Your details</h2>
+              <div class="form-grid form-grid--2">
+                <div class="field field--full">
+                  <label class="field__label" for="co-name">Full name<span class="req" aria-hidden="true">*</span></label>
+                  <input class="input" id="co-name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="80"
+                         data-msg-value-missing="Please enter your full name." />
+                </div>
+                <div class="field">
+                  <label class="field__label" for="co-phone">Phone number<span class="req" aria-hidden="true">*</span></label>
+                  <input class="input" id="co-phone" name="phone" type="tel" autocomplete="tel" required inputmode="tel" maxlength="20"
+                         placeholder="(555) 123-4567" data-msg-value-missing="We need a phone number in case of order questions." />
+                </div>
+                <div class="field">
+                  <label class="field__label" for="co-email">Email<span class="req" aria-hidden="true">*</span></label>
+                  <input class="input" id="co-email" name="email" type="email" autocomplete="email" required maxlength="120"
+                         placeholder="you@example.com" data-msg-value-missing="Please enter your email for the receipt." />
+                </div>
+              </div>
+            </div>
+
+            <div class="form-section" data-address-section>
+              <h2 class="form-section__title"><span>3</span> Delivery address</h2>
+              <div class="form-grid form-grid--2">
+                <div class="field field--full">
+                  <label class="field__label" for="co-address">Street address<span class="req" aria-hidden="true">*</span></label>
+                  <input class="input" id="co-address" name="address" type="text" autocomplete="street-address" required minlength="5" maxlength="140"
+                         placeholder="House number, street, apartment" data-msg-value-missing="Please enter a delivery address." />
+                </div>
+                <div class="field">
+                  <label class="field__label" for="co-city">City<span class="req" aria-hidden="true">*</span></label>
+                  <input class="input" id="co-city" name="city" type="text" autocomplete="address-level2" required minlength="2" maxlength="60"
+                         data-msg-value-missing="Please enter your city." />
+                </div>
+                <div class="field">
+                  <label class="field__label" for="co-zip">Postal code <span class="field__hint">(optional)</span></label>
+                  <input class="input" id="co-zip" name="zip" type="text" autocomplete="postal-code" maxlength="12" />
+                </div>
+              </div>
+            </div>
+
+            <div class="form-section" data-pickup-section hidden>
+              <h2 class="form-section__title"><span>3</span> Pickup location</h2>
+              <div class="info-row">
+                <span class="info-row__icon" data-icon="pin"></span>
+                <div><h3>Smash &amp; Groove</h3><p data-address></p><p><span class="status-pill" data-open-status></span></p></div>
+              </div>
+            </div>
+
+            <div class="form-section">
+              <h2 class="form-section__title"><span>4</span> Order notes</h2>
+              <div class="field">
+                <label class="field__label" for="co-notes">Anything we should know? <span class="field__hint">(optional)</span></label>
+                <textarea class="textarea" id="co-notes" name="notes" maxlength="300" placeholder="Gate code, allergies, cutlery…"></textarea>
+              </div>
+            </div>
+
+            <div class="form-section">
+              <h2 class="form-section__title"><span>5</span> Payment</h2>
+              <p class="demo-note"><span data-icon="info"></span>
+                <span><strong>Demo checkout — no payment is taken and no order is sent to the restaurant.</strong>
+                Online payments need a secure payment provider (e.g. Stripe) and an order backend, which aren't connected yet.</span>
+              </p>
+            </div>
+          </form>
+
+          <aside class="panel order-summary" aria-labelledby="summary-title">
+            <h2 class="panel__title" id="summary-title">Order summary</h2>
+            <p class="panel__lead" data-summary-count></p>
+            <ul class="summary-items" role="list" data-summary-items></ul>
+            <div data-summary-promo></div>
+            <div class="totals" data-summary-totals></div>
+            <button type="submit" form="checkout-form" class="btn btn--primary btn--lg btn--block" data-place-order>
+              <span data-icon="check"></span> Place order · <span data-place-total></span>
+            </button>
+            <p class="field__hint">By placing this demo order you agree that it is a simulation for testing purposes only.</p>
+            <a class="link-btn" href="menu.html">← Add more items</a>
+          </aside>
+        </div>
+      </div>
+
+      <!-- ===== Empty cart view ===== -->
+      <div data-view="empty" hidden>
+        <div class="empty-state">
+          <div class="empty-state__icon"><span data-icon="bag"></span></div>
+          <h1 class="section__title">Your cart is empty</h1>
+          <p>Add a few favourites from the menu and come back here to check out.</p>
+          <a class="btn btn--primary btn--lg" href="menu.html">Browse the menu <span data-icon="arrowRight"></span></a>
+        </div>
+      </div>
+
+      <!-- ===== Confirmation view (rendered by js/checkout.js) ===== -->
+      <div data-view="confirmation" hidden tabindex="-1"></div>
+    </div>
+  </main>
+</body>
+</html>

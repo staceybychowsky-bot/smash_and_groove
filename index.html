@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Smash &amp; Groove | Burgers, Pizza &amp; Fried Chicken — Order Online</title>
+  <meta name="description" content="Smash &amp; Groove serves smashed burgers, stone-baked pizza, crispy fried chicken and thick shakes. Order online for delivery or pickup, or book a table." />
+  <meta name="theme-color" content="#111111" />
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Smash &amp; Groove" />
+  <meta property="og:title" content="Smash &amp; Groove — Good Food. Great Vibes." />
+  <meta property="og:description" content="Smashed burgers, crispy chicken, pizza and shakes. Order online or book a table." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&amp;fit=crop&amp;w=1200&amp;h=630&amp;q=70" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Outfit:wght@500;600;700;800&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+
+  <script src="js/utils.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/menu.js" defer></script>
+</head>
+<body data-page="home">
+  <main id="main" tabindex="-1">
+
+    <!-- ============ Hero ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__glow hero__glow--one" aria-hidden="true"></div>
+      <div class="hero__glow hero__glow--two" aria-hidden="true"></div>
+
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="hero__badge"><strong>NEW</strong> Hot Honey Chicken Burger just dropped</p>
+          <h1 class="hero__title" id="hero-title">
+            <span class="line">Good Food.</span>
+            <span class="line">Great Vibes.</span>
+            <span class="line text-gradient">Smash &amp; Groove.</span>
+          </h1>
+          <p class="hero__text">
+            Hand-smashed burgers, crispy fried chicken, stone-baked pizza and shakes thick enough to need a spoon.
+            Made fresh to order — delivered hot or ready for pickup.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary btn--lg" href="menu.html"><span data-icon="bag"></span> Order Now</a>
+            <a class="btn btn--ghost btn--lg" href="#featured">Explore Menu <span data-icon="arrowRight"></span></a>
+          </div>
+          <dl class="hero__stats">
+            <div class="hero__stat"><dt class="visually-hidden">Average rating</dt><dd><strong>4.9★</strong><span>Average rating*</span></dd></div>
+            <div class="hero__stat"><dt class="visually-hidden">Delivery time</dt><dd><strong>~25 min</strong><span>Typical delivery*</span></dd></div>
+            <div class="hero__stat"><dt class="visually-hidden">Menu size</dt><dd><strong>25+</strong><span>Dishes &amp; drinks</span></dd></div>
+          </dl>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="hero__ring"></div>
+          <div class="hero__plate">
+            <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&amp;fit=crop&amp;w=900&amp;q=75"
+                 srcset="https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&amp;fit=crop&amp;w=500&amp;q=75 500w,
+                         https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&amp;fit=crop&amp;w=900&amp;q=75 900w"
+                 sizes="(min-width: 1024px) 440px, 80vw"
+                 alt="" width="900" height="900" fetchpriority="high" />
+          </div>
+          <div class="hero__side hero__side--fries">
+            <img src="https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?auto=format&amp;fit=crop&amp;w=320&amp;q=70" alt="" width="320" height="320" />
+          </div>
+          <div class="hero__side hero__side--shake">
+            <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&amp;fit=crop&amp;w=260&amp;q=70" alt="" width="260" height="260" />
+          </div>
+          <div class="hero__chip hero__chip--rating">
+            <span class="hero__chip-icon" data-icon="star"></span>
+            <div><strong>4.9 / 5</strong><span>from 2,000+ reviews*</span></div>
+          </div>
+          <div class="hero__chip hero__chip--delivery">
+            <span class="hero__chip-icon" data-icon="bike"></span>
+            <div><strong>Fast delivery</strong><span>Hot to your door</span></div>
+          </div>
+        </div>
+      </div>
+      <span class="hero__scroll" aria-hidden="true">Scroll</span>
+    </section>
+
+    <!-- ============ Marquee ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <div class="marquee__group"><span>Smash Burgers</span><span>Crispy Chicken</span><span>Stone-Baked Pizza</span><span>Loaded Fries</span><span>Thick Shakes</span><span>Great Vibes</span></div>
+        <div class="marquee__group"><span>Smash Burgers</span><span>Crispy Chicken</span><span>Stone-Baked Pizza</span><span>Loaded Fries</span><span>Thick Shakes</span><span>Great Vibes</span></div>
+      </div>
+    </div>
+
+    <!-- ============ Featured dishes ============ -->
+    <section class="section" id="featured" aria-labelledby="featured-title">
+      <div class="container">
+        <div class="section__header section__header--split reveal">
+          <div>
+            <p class="eyebrow">Crowd favourites</p>
+            <h2 class="section__title" id="featured-title">Most-loved on the menu</h2>
+            <p class="section__lead">The dishes our regulars can't stop ordering. Tap any dish for sizes, extras and details.</p>
+          </div>
+          <a class="btn btn--ghost" href="menu.html">See full menu <span data-icon="arrowRight"></span></a>
+        </div>
+
+        <div class="product-grid" data-featured-grid data-stagger aria-live="polite">
+          <!-- Skeleton placeholders, replaced by js/menu.js -->
+          <div class="product-card skeleton" aria-hidden="true"><div class="product-card__media"></div><div class="product-card__body"><div class="skeleton__line skeleton__line--title"></div><div class="skeleton__line"></div><div class="skeleton__line skeleton__line--short"></div></div></div>
+          <div class="product-card skeleton" aria-hidden="true"><div class="product-card__media"></div><div class="product-card__body"><div class="skeleton__line skeleton__line--title"></div><div class="skeleton__line"></div><div class="skeleton__line skeleton__line--short"></div></div></div>
+          <div class="product-card skeleton" aria-hidden="true"><div class="product-card__media"></div><div class="product-card__body"><div class="skeleton__line skeleton__line--title"></div><div class="skeleton__line"></div><div class="skeleton__line skeleton__line--short"></div></div></div>
+        </div>
+        <noscript><p class="form-alert form-alert--error">Please enable JavaScript to browse the menu and order online.</p></noscript>
+      </div>
+    </section>
+
+    <!-- ============ Why choose us ============ -->
+    <section class="section section--surface" aria-labelledby="why-title">
+      <div class="container">
+        <div class="section__header section__header--center reveal">
+          <p class="eyebrow">Why Smash &amp; Groove?</p>
+          <h2 class="section__title" id="why-title">Serious about flavour. Never boring.</h2>
+          <p class="section__lead">Every dish is built on four promises we don't compromise on.</p>
+        </div>
+        <div class="grid features" data-stagger>
+          <article class="feature reveal">
+            <div class="feature__icon" data-icon="leaf"></div>
+            <h3>Fresh ingredients</h3>
+            <p>Beef ground in-house daily, produce delivered every morning, sauces made from scratch. Nothing sits under a heat lamp.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature__icon" data-icon="award"></div>
+            <h3>Premium quality</h3>
+            <p>Brioche from a local bakery, aged cheddar, 48-hour fermented pizza dough. Small details, big difference.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature__icon" data-icon="bike"></div>
+            <h3>Fast delivery</h3>
+            <p>Cooked to order and packed to stay crispy, so your fries arrive as good as they left the kitchen.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature__icon" data-icon="flame"></div>
+            <h3>Great taste</h3>
+            <p>Bold seasoning, perfect sear, signature Groove sauce. Flavour that keeps you coming back for one more bite.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Special offers ============ -->
+    <section class="section" id="offers" aria-labelledby="offers-title">
+      <div class="container">
+        <div class="section__header reveal">
+          <p class="eyebrow">Deals &amp; combos</p>
+          <h2 class="section__title" id="offers-title">Special offers</h2>
+          <p class="section__lead">More food, less spend. Demo offers — codes work in this site's cart.</p>
+        </div>
+
+        <div class="grid offers" data-stagger>
+          <article class="offer offer--wide reveal">
+            <img class="offer__bg" data-photo="photo-1594212699903-ec8a3eca50f5" data-width="900" data-sizes="(min-width: 1024px) 50vw, 100vw" alt="" loading="lazy" width="900" height="600" />
+            <span class="offer__tag">Combo deal</span>
+            <h3>The Groove Combo — $18.99</h3>
+            <p>Classic Smash burger, Sea Salt fries and a medium soda. The full experience in one tap.</p>
+            <div class="offer__actions">
+              <button type="button" class="btn btn--primary" data-quick-add="jamz-combo"><span data-icon="plus"></span> Add combo</button>
+              <button type="button" class="btn btn--ghost" data-open-product="jamz-combo">Details</button>
+            </div>
+          </article>
+
+          <article class="offer reveal">
+            <img class="offer__bg" data-photo="photo-1565299624946-b28f40a0ae38" data-width="640" data-sizes="(min-width: 1024px) 25vw, 100vw" alt="" loading="lazy" width="640" height="640" />
+            <span class="offer__tag">10% off</span>
+            <h3>First-order treat</h3>
+            <p>Take 10% off your whole order with this code at checkout.</p>
+            <div class="offer__actions">
+              <span class="promo-code">GROOVE10</span>
+              <button type="button" class="btn btn--ghost btn--sm" data-copy-code="GROOVE10"><span data-icon="copy"></span> Copy</button>
+            </div>
+          </article>
+
+          <article class="offer reveal">
+            <img class="offer__bg" data-photo="photo-1626082927389-6cd097cdc6ec" data-width="640" data-sizes="(min-width: 1024px) 25vw, 100vw" alt="" loading="lazy" width="640" height="640" />
+            <span class="offer__tag">Share it</span>
+            <h3>Squad Box — $39.99</h3>
+            <p>Large pizza, 10pc bucket, loaded fries and 4 sodas. Feeds 3–4.</p>
+            <div class="offer__actions">
+              <button type="button" class="btn btn--primary btn--sm" data-quick-add="squad-box"><span data-icon="plus"></span> Add box</button>
+            </div>
+          </article>
+        </div>
+
+        <aside class="promo-banner reveal" aria-label="Free delivery offer">
+          <div>
+            <h3>Free delivery on orders over $40</h3>
+            <p>Or use code <strong>FREESHIP</strong> on any order. Demo offer.</p>
+          </div>
+          <a class="btn btn--dark btn--lg" href="menu.html">Start your order <span data-icon="arrowRight"></span></a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ Reviews ============ -->
+    <section class="section section--surface" aria-labelledby="reviews-title">
+      <div class="container">
+        <div class="section__header section__header--split reveal">
+          <div>
+            <p class="eyebrow">Real talk</p>
+            <h2 class="section__title" id="reviews-title">What our guests say</h2>
+          </div>
+          <div class="rating-summary">
+            <span class="rating-summary__score">4.9</span>
+            <div>
+              <span class="stars" role="img" aria-label="Rated 4.9 out of 5"><span data-icon="star"></span><span data-icon="star"></span><span data-icon="star"></span><span data-icon="star"></span><span data-icon="star"></span></span>
+              <p class="rating-summary__meta">Sample rating — replace with live review data</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- PLACEHOLDER testimonials: replace with genuine customer reviews before launch. -->
+        <div class="grid reviews" data-stagger>
+          <figure class="review reveal">
+            <span class="stars" role="img" aria-label="Rated 5 out of 5"><span data-icon="star"></span><span data-icon="star"></span><span data-icon="star"></span><span data-icon="star"></span><span data-icon="star"></span></span>
+            <blockquote class="review__quote">“The Double Smash Royale is ridiculous — crispy edges, so much flavour. Fries were still crunchy after delivery, which never happens.”</blockquote>
+            <figcaption class="review__author"><span class="avatar" aria-hidden="true">AM</span><div><strong>Alex M.</strong><span>Delivery order · Sample review</span></div></figcaption>
+          </figure>
+          <figure class="review reveal">
+            <span class="stars" role="img" aria-label="Rated 5 out of 5"><span data-icon="star"></span><span data-icon="star"></span><span data-icon="star"></span><span data-icon="star"></span><span data-icon="star"></span></span>
+            <blockquote class="review__quote">“Brought the whole team for a birthday. Great music, friendly staff, and the hot honey tenders disappeared in seconds.”</blockquote>
+            <figcaption class="review__author"><span class="avatar" aria-hidden="true">PR</span><div><strong>Priya R.</strong><span>Dine-in · Sample review</span></div></figcaption>
+          </figure>
+          <figure class="review reveal">
+            <span class="stars" role="img" aria-label="Rated 4 out of 5"><span data-icon="star"></span><span data-icon="star"></span><span data-icon="star"></span><span data-icon="star"></span><span class="is-empty" data-icon="star"></span></span>
+            <blockquote class="review__quote">“Best veggie burger I've had in ages, and the cookies &amp; cream shake is dangerous. Gets busy on Fridays — book ahead.”</blockquote>
+            <figcaption class="review__author"><span class="avatar" aria-hidden="true">JT</span><div><strong>Jordan T.</strong><span>Pickup order · Sample review</span></div></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Location ============ -->
+    <section class="section" id="location" aria-labelledby="location-title">
+      <div class="container">
+        <div class="section__header reveal">
+          <p class="eyebrow">Come hungry</p>
+          <h2 class="section__title" id="location-title">Find us</h2>
+        </div>
+        <div class="location">
+          <div class="location__card reveal">
+            <span class="status-pill" data-open-status>Checking hours…</span>
+            <div class="info-row">
+              <span class="info-row__icon" data-icon="pin"></span>
+              <div><h3>Address</h3><p data-address></p></div>
+            </div>
+            <div class="info-row">
+              <span class="info-row__icon" data-icon="phone"></span>
+              <div><h3>Call us</h3><a data-phone href="#"></a></div>
+            </div>
+            <div class="info-row">
+              <span class="info-row__icon" data-icon="clock"></span>
+              <div class="hours-wrap"><h3>Opening hours</h3><table class="hours" data-hours-table aria-label="Opening hours"></table></div>
+            </div>
+            <div class="offer__actions">
+              <a class="btn btn--primary" data-directions href="#"><span data-icon="navigation"></span> Get directions</a>
+              <a class="btn btn--ghost" href="reservation.html"><span data-icon="calendar"></span> Book a table</a>
+            </div>
+          </div>
+          <div class="map reveal">
+            <iframe data-map title="Map showing the Smash &amp; Groove location (placeholder address)" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <span class="map__note">Placeholder location — update in js/utils.js</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Newsletter ============ -->
+    <section class="section" aria-labelledby="newsletter-title">
+      <div class="container">
+        <div class="newsletter reveal">
+          <p class="eyebrow">Join the Groove list</p>
+          <h2 id="newsletter-title">Deals, drops &amp; secret menu items</h2>
+          <p>Be first to hear about new dishes and members-only offers. No spam, unsubscribe any time.</p>
+          <form class="newsletter__form" data-newsletter novalidate>
+            <div class="field">
+              <label class="visually-hidden" for="newsletter-email">Email address</label>
+              <input class="input" id="newsletter-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required
+                     data-msg-value-missing="Enter your email to subscribe." />
+            </div>
+            <button type="submit" class="btn btn--primary btn--lg"><span data-icon="send"></span> Subscribe</button>
+          </form>
+          <p class="newsletter__fine">Demo form — your email is stored only in this browser.</p>
+        </div>
+      </div>
+    </section>
+
+    <p class="container newsletter__fine">*Ratings and delivery times shown are sample figures for this demo.</p>
+  </main>
+</body>
+</html>
